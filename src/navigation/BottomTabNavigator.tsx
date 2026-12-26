@@ -3,7 +3,7 @@ import HomeScreen from '../screens/home';
 import CategoryScreen from '../screens/category';
 import CartScreen from '../screens/cart';
 import WishListScreen from '../screens/wishListScreen';
-import BottomTabUi from './components/BottomTab';
+import BottomTabUi from './components/BottomTabCustomUi/BottomTab';
 
 const Tab = createBottomTabNavigator<any>();
 
