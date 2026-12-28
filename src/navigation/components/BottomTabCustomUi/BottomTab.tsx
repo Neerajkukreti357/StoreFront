@@ -23,7 +23,6 @@ const BottomTabUi = ({ state, navigation }: BottomTabBarProps) => {
           numberOfTabs={state.routes.length}
         />
       </View>
-
       {state.routes.map((route, index) => {
         const isFocused = state.index === index;
         const Src = Sources[route.name];

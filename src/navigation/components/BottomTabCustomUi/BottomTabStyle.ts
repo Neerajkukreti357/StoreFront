@@ -6,24 +6,24 @@ const circleSize = moderateScale(56);
 
 export const styles = StyleSheet.create({
   safeArea: {
-  backgroundColor: 'transparent',
-},
+    backgroundColor: 'transparent',
+  },
 
-container: {
-  flexDirection: 'row',
-  alignItems: 'center',
-  height: verticalScale(70),
-  backgroundColor: 'transparent',
-  overflow: 'visible',
-},
+  container: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    height: verticalScale(70),
+    backgroundColor: 'transparent',
+    overflow: 'visible',
+  },
 
-svgContainer: {
-  position: 'absolute',
-  top: 0,
-  left: 0,
-  right: 0,
-  backgroundColor: 'transparent',
-},
+  svgContainer: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    backgroundColor: 'transparent',
+  },
 
   tab: {
     flex: 1,
@@ -51,5 +51,4 @@ svgContainer: {
     justifyContent: 'center',
     alignItems: 'center',
   },
-  
 });
