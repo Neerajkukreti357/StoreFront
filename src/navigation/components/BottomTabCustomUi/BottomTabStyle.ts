@@ -16,7 +16,7 @@ export const styles = StyleSheet.create({
     backgroundColor: 'transparent',
     overflow: 'visible',
     width: '100%',
-    maxWidth: 500,
+    maxWidth: 600,
     alignSelf: 'center',
     paddingTop:verticalScale(15)
   },
