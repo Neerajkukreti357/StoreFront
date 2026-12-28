@@ -12,9 +12,13 @@ export const styles = StyleSheet.create({
   container: {
     flexDirection: 'row',
     alignItems: 'center',
-    height: verticalScale(70),
+    height: verticalScale(60),
     backgroundColor: 'transparent',
     overflow: 'visible',
+    width: '100%',
+    maxWidth: 500,
+    alignSelf: 'center',
+    paddingTop:verticalScale(15)
   },
 
   svgContainer: {
@@ -23,14 +27,15 @@ export const styles = StyleSheet.create({
     left: 0,
     right: 0,
     backgroundColor: 'transparent',
+    borderTopLeftRadius: moderateScale(20),
+    borderTopRightRadius: moderateScale(20),
+    overflow: 'hidden',
   },
 
   tab: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    // paddingVertical: verticalScale(10),
-    // gap: scale(5),
   },
 
   activeText: {

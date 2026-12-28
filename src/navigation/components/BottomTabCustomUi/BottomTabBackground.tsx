@@ -1,6 +1,5 @@
 import { useEffect } from 'react';
 import Svg, { Path } from 'react-native-svg';
-import { useWindowDimensions } from 'react-native';
 import { moderateScale, verticalScale } from 'react-native-size-matters';
 
 import Animated, {
@@ -8,26 +7,22 @@ import Animated, {
   useAnimatedProps,
   withTiming,
 } from 'react-native-reanimated';
-
-interface BackgroundProps {
-  selectedIndex: number;
-  numberOfTabs: number;
-}
+import { BackgroundProps } from './type';
 
 const AnimatedPath = Animated.createAnimatedComponent(Path);
 
 const BottomTabBackground = ({
   selectedIndex,
   numberOfTabs,
+  width
 }: BackgroundProps) => {
-  const { width } = useWindowDimensions();
 
-  const height = verticalScale(70);
+  const height = verticalScale(60);
 
-  const tabWidth = width / numberOfTabs;
+  const tabWidth = numberOfTabs > 0 ? width / numberOfTabs : 0;
 
   const circleRadius = moderateScale(28);
-  const gap = moderateScale(10);
+  const gap = moderateScale(15);
   const radius = circleRadius + gap;
   const edgeRadius = moderateScale(14);
 
