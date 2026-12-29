@@ -2,6 +2,7 @@ import { StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { moderateScale } from 'react-native-size-matters';
 import { SearchInputField } from '../../components/Fields';
+import ImageSlider from '../../components/ImageSlider/ImageSlider';
 
 const HomeScreen = () => {
   return (
@@ -9,6 +10,7 @@ const HomeScreen = () => {
     style={styles.container}
     >
       <SearchInputField/>
+      <ImageSlider/>
     </SafeAreaView>
   );
 };
