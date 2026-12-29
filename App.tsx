@@ -9,15 +9,18 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { NavigationContainer } from '@react-navigation/native';
 import RootNavigation from './src/navigation/RootNavigator';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
+import BootSplash from "react-native-bootsplash";
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
+
+  const onReady = () => BootSplash.hide({fade:true})
 
   return (
     <GestureHandlerRootView style={style.wrapperContainer}>
       <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <SafeAreaProvider>
-        <NavigationContainer>
+        <NavigationContainer onReady={onReady}>
           <RootNavigation />
         </NavigationContainer>
       </SafeAreaProvider>

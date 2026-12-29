@@ -20,6 +20,8 @@
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
 		94F7C9B714A718310DA6BE9C /* ReactHeaders in Frameworks */ = {isa = PBXBuildFile; productRef = 512EBECF5434FD7A6AF7C967 /* ReactHeaders */; };
 		D6BD17EA9023C9F39246B71F /* Autolinked in Frameworks */ = {isa = PBXBuildFile; productRef = 3AFDEFB917B01458307FDE0A /* Autolinked */; };
+		36EB9C71C91345B1BEC3434A /* BootSplash.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C54854DCB63641AF9AC52B01 /* BootSplash.storyboard */; };
+		FF32A9E75ABE405890FA3528 /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A49B0C27281046CCA3913C47 /* Colors.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -34,6 +36,8 @@
 		92EC971C4E6645D88406D02E /* Inter_18pt-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 515803535737; includeInIndex = 0; lastKnownFileType = unknown; name = "Inter_18pt-Regular.ttf"; path = "../assets/fonts/Inter_18pt-Regular.ttf"; sourceTree = "<group>"; };
 		95CBC261329848D7A0759302 /* SplineSansMono-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 515803535737; includeInIndex = 0; lastKnownFileType = unknown; name = "SplineSansMono-Medium.ttf"; path = "../assets/fonts/SplineSansMono-Medium.ttf"; sourceTree = "<group>"; };
 		A53291DB65A94A7A8C7E271E /* Inter_24pt-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 515803535737; includeInIndex = 0; lastKnownFileType = unknown; name = "Inter_24pt-Bold.ttf"; path = "../assets/fonts/Inter_24pt-Bold.ttf"; sourceTree = "<group>"; };
+		C54854DCB63641AF9AC52B01 /* BootSplash.storyboard */ = {isa = PBXFileReference; name = "BootSplash.storyboard"; path = "AwesomeProject/BootSplash.storyboard"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A49B0C27281046CCA3913C47 /* Colors.xcassets */ = {isa = PBXFileReference; name = "Colors.xcassets"; path = "AwesomeProject/Colors.xcassets"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = folder.assetcatalog; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -62,6 +66,8 @@
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+				C54854DCB63641AF9AC52B01 /* BootSplash.storyboard */,
+				A49B0C27281046CCA3913C47 /* Colors.xcassets */,
 			);
 			name = AwesomeProject;
 			sourceTree = "<group>";
@@ -190,6 +196,8 @@
 				0EFC6A34111B4281926C0416 /* SplineSansMono-Medium.ttf in Resources */,
 				4E1437998FA143268BE26188 /* Inter_24pt-Bold.ttf in Resources */,
 				37ADDA56D5B4494F927F6A0B /* Inter_18pt-Regular.ttf in Resources */,
+				36EB9C71C91345B1BEC3434A /* BootSplash.storyboard in Resources */,
+				FF32A9E75ABE405890FA3528 /* Colors.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
