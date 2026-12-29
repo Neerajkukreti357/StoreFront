@@ -8,6 +8,7 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 import { BackgroundProps } from './type';
+import { AppColors } from '../../../theme/AppColors';
 
 const AnimatedPath = Animated.createAnimatedComponent(Path);
 
@@ -75,7 +76,7 @@ const BottomTabBackground = ({
       <AnimatedPath
         animatedProps={animatedProps}
         fill="white"
-        stroke="#EEEEEE"
+        stroke={AppColors.bottomBarStrokeColor}
         strokeWidth={1}
       />
     </Svg>

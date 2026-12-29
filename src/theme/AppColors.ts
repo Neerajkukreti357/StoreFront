@@ -5,5 +5,8 @@ export const AppColors = {
     borderColor:"#D6D6D9",
     black:"#000000",
     sliderBackground:"#EBE7E1",
-    simpleButtonColor:"#FF650E"
+    simpleButtonColor:"#FF650E",
+    silderCircleBgColor:"#DFD8CE",
+    placeHolderTextColor:"#76767D",
+    bottomBarStrokeColor:"#EEEEEE"
 }

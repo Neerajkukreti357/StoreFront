@@ -12,7 +12,6 @@ import { AppColors } from '../../theme/AppColors';
 import AppButton from '../buttons/AppButton';
 
 const RenderItem = ({ item }: ListRenderItemInfo<ProductItem>) => {
-  console.log(item);
   return (
     <View style={styles.mainContainer}>
       <View style={styles.textContainer}>
@@ -74,7 +73,7 @@ const styles = StyleSheet.create({
     width: scale(250),
     aspectRatio: 1,
     borderRadius: '50%',
-    backgroundColor: '#E7E1D8',
+    backgroundColor:AppColors.silderCircleBgColor,
     left: '0%',
     top: '-20%',
   },

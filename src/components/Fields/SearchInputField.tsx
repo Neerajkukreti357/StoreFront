@@ -9,7 +9,7 @@ const SearchInputField = () => {
   return (
     <View style={style.inputContainer}>
       <ButtonImage onPress={() => {}} src={Images.Search} />
-      <TextInput placeholder="Search..." style={style.inputField} />
+      <TextInput placeholder="Search..." style={style.inputField} placeholderTextColor={AppColors.placeHolderTextColor}/>
       <ButtonImage onPress={() => {}} src={Images.Filter} />
     </View>
   );

@@ -20,6 +20,7 @@ export default HomeScreen;
 
 const styles = StyleSheet.create({
   container:{
-    padding:moderateScale(20)
+    padding:moderateScale(20),
+    gap:moderateScale(15)
   }
 })
