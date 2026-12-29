@@ -1,4 +1,7 @@
 export const AppColors = {
     primary:"#FF650E",
-    white:"#ffffff"
+    white:"#ffffff",
+    buttonImage:"#F6F6F7",
+    borderColor:"#D6D6D9",
+    black:"#000000"
 }

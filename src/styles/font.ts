@@ -4,9 +4,10 @@ import { moderateScale } from 'react-native-size-matters';
 // Use the names registered in your app. These match your filenames without .ttf.
 // If a font is registered under another name, change it here only.
 const family = {
-  regular: 'Inter_18pt-Regular',
-  bold: 'Inter_24pt-Bold',
-  monoMedium: 'SplineSansMono-Medium',
+  regular: 'Poppins-Regular',   // 400
+  medium: 'Poppins-Medium',     // 500
+  semiBold: 'Poppins-SemiBold', // 600
+  bold: 'Poppins-Bold',         // 700
 } as const;
 
 const FONT_SCALE_FACTOR = 0.3;
@@ -42,5 +43,5 @@ export const fonts = {
   size,
   regular: stylesFor(family.regular),
   bold: stylesFor(family.bold),
-  monoMedium: stylesFor(family.monoMedium),
+  monoMedium: stylesFor(family.medium),
 } as const;
