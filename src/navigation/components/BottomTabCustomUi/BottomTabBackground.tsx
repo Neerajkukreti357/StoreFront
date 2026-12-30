@@ -75,9 +75,7 @@ const BottomTabBackground = ({
     <Svg width={width} height={height}>
       <AnimatedPath
         animatedProps={animatedProps}
-        fill="white"
-        stroke={AppColors.bottomBarStrokeColor}
-        strokeWidth={1}
+        fill={AppColors.white}
       />
     </Svg>
   );
